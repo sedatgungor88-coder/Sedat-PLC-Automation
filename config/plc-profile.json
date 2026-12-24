@@ -1,0 +1,17 @@
+{
+  "profile_name": "sedat-delta-as228p-a",
+  "vendor": "Delta Electronics",
+  "plc_family": "AS",
+  "model": "AS228P-A",
+  "ide": "ISPSoft",
+  "ide_version": "TO_BE_VERIFIED_ON_HOST",
+  "adapter": "delta.ispsoft",
+  "mapping_id": "delta-as200-300",
+  "default_mode": "offline",
+  "physical_plc_connection_allowed_by_default": false,
+  "notes": [
+    "Exact CPU model and firmware must be verified from the device and ISPSoft project.",
+    "Adapter mapping does not imply every operation is qualified for every firmware.",
+    "Do not download to a live PLC without explicit approval and a verified backup."
+  ]
+}
