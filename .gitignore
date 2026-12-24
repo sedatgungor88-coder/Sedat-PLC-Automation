@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+deps/
+plc-agent-data/
+workspaces/
+build/
+dist/
+*.egg-info/
+*.bak
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
